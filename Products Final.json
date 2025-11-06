@@ -1,0 +1,595 @@
+[{
+  "_id": {
+    "$oid": "686a69d43b9a272a2126c490"
+  },
+  "name": "Pizza",
+  "description": "delicuies",
+  "category": "Pizza",
+  "price": 10,
+  "picture": "pizza1.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:19:32.631Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-06T13:14:02.384Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a69e03b9a272a2126c492"
+  },
+  "name": "Pizza",
+  "description": "delicuies",
+  "category": "Pizza",
+  "price": 30,
+  "picture": "pizza2.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:19:44.193Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-06T12:19:44.193Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a69ea3b9a272a2126c494"
+  },
+  "name": "Pizza",
+  "description": "delicuies",
+  "category": "Pizza",
+  "price": 30,
+  "picture": "pizza3.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:19:54.492Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-06T12:19:54.492Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a6a323b9a272a2126c498"
+  },
+  "name": "Pizza",
+  "description": "delicuies",
+  "category": "Pizza",
+  "price": 30,
+  "picture": "pizza4.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:21:06.343Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-06T12:21:06.343Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a6a613b9a272a2126c49c"
+  },
+  "name": "Pizza",
+  "description": "delicuies",
+  "category": "Pizza",
+  "price": 30,
+  "picture": "pizza6.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:21:53.154Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-06T12:21:53.154Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a6a653b9a272a2126c49e"
+  },
+  "name": "Pizza",
+  "description": "delicuies",
+  "category": "Pizza",
+  "price": 30,
+  "picture": "pizza7.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:21:57.493Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-06T12:21:57.493Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a6a693b9a272a2126c4a0"
+  },
+  "name": "Pizza",
+  "description": "delicuies",
+  "category": "Pizza",
+  "price": 30,
+  "picture": "pizza8.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:22:01.470Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-06T12:22:01.470Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a6a743b9a272a2126c4a2"
+  },
+  "name": "Pizza",
+  "description": "delicuies",
+  "category": "Pizza",
+  "price": 30,
+  "picture": "pizza9.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:22:12.298Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-06T12:22:12.298Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a6a793b9a272a2126c4a4"
+  },
+  "name": "Pizza",
+  "description": "delicuies",
+  "category": "Pizza",
+  "price": 30,
+  "picture": "pizza10.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:22:17.548Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-06T12:22:17.548Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a6a813b9a272a2126c4a6"
+  },
+  "name": "Pizza",
+  "description": "delicuies",
+  "category": "Pizza",
+  "price": 30,
+  "picture": "pizza11.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:22:25.876Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-06T12:22:25.876Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a6bc03b9a272a2126c4bc"
+  },
+  "name": "Creamed",
+  "description": "delicuies",
+  "category": "Creamed",
+  "price": 30,
+  "picture": "pasta4.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:27:44.891Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-06T12:27:44.891Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a6bc53b9a272a2126c4be"
+  },
+  "name": "Creamed",
+  "description": "delicuies",
+  "category": "Creamed",
+  "price": 30,
+  "picture": "pasta3.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:27:49.912Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-06T12:27:49.912Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a6bca3b9a272a2126c4c0"
+  },
+  "name": "Creamed",
+  "description": "delicuies",
+  "category": "Creamed",
+  "price": 30,
+  "picture": "pasta2.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:27:54.105Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-06T12:27:54.105Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a6bce3b9a272a2126c4c2"
+  },
+  "name": "Creamed",
+  "description": "delicuies",
+  "category": "Creamed",
+  "price": 30,
+  "picture": "pasta1.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:27:58.088Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-06T12:27:58.088Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a6c233b9a272a2126c4c4"
+  },
+  "name": "Pizza",
+  "description": "delicuies",
+  "category": "Pizza",
+  "price": 30,
+  "picture": "Pizza5.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:29:23.149Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-06T12:29:23.149Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a6e283b9a272a2126c4f4"
+  },
+  "name": "ravioli",
+  "description": "delicuies",
+  "category": "Creamed",
+  "price": 30,
+  "picture": "ravioli1.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:38:00.573Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-06T12:38:00.573Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a6e2e3b9a272a2126c4f6"
+  },
+  "name": "ravioli",
+  "description": "delicuies",
+  "category": "Creamed",
+  "price": 30,
+  "picture": "ravioli2.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:38:06.793Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-06T12:38:06.793Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a6e333b9a272a2126c4f8"
+  },
+  "name": "ravioli",
+  "description": "delicuies",
+  "category": "Creamed",
+  "price": 30,
+  "picture": "ravioli3.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:38:11.838Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-06T12:38:11.838Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a6ec13b9a272a2126c502"
+  },
+  "name": "homePrice",
+  "description": "delicuies",
+  "category": "Creamed",
+  "price": 30,
+  "picture": "homePrice.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:40:33.581Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-06T12:40:33.581Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a6f793b9a272a2126c50c"
+  },
+  "name": "Dream salad",
+  "description": "delicuies",
+  "category": "Salads",
+  "price": 30,
+  "picture": "Dreamsalad.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:43:37.998Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-16T10:10:06.763Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a6fa33b9a272a2126c510"
+  },
+  "name": "Large Green Salad",
+  "description": "delicuies",
+  "category": "Salads",
+  "price": 30,
+  "picture": "Large Green Salad.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:44:19.220Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-16T10:10:14.279Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a6fc53b9a272a2126c514"
+  },
+  "name": "Salad toast",
+  "description": "delicuies",
+  "category": "Salads",
+  "price": 30,
+  "picture": "Salad toast.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:44:53.267Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-16T10:10:17.482Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a6ff23b9a272a2126c518"
+  },
+  "name": "Sweet potato crush salad",
+  "description": "delicuies",
+  "category": "Salads",
+  "price": 30,
+  "picture": "Sweet potato crush salad.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:45:38.423Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-16T10:10:21.278Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a710a3b9a272a2126c523"
+  },
+  "name": "Drink",
+  "description": "delicuies",
+  "category": "Drinks",
+  "price": 30,
+  "picture": "drink1.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:50:18.873Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-16T10:10:24.428Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a710f3b9a272a2126c525"
+  },
+  "name": "Drink",
+  "description": "delicuies",
+  "category": "Drinks",
+  "price": 30,
+  "picture": "drink2.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:50:23.670Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-16T10:10:28.844Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a711e3b9a272a2126c528"
+  },
+  "name": "Drink",
+  "description": "delicuies",
+  "category": "Drinks",
+  "price": 30,
+  "picture": "drink3.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:50:38.961Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-16T10:10:32.541Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a71243b9a272a2126c52a"
+  },
+  "name": "Drink",
+  "description": "delicuies",
+  "category": "Drinks",
+  "price": 30,
+  "picture": "drink4.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:50:44.608Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-16T10:10:36.273Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a71293b9a272a2126c52c"
+  },
+  "name": "Drink",
+  "description": "delicuies",
+  "category": "Drinks",
+  "price": 30,
+  "picture": "drink5.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:50:49.603Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-16T10:10:39.817Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a71303b9a272a2126c52e"
+  },
+  "name": "Drink",
+  "description": "delicuies",
+  "category": "Drinks",
+  "price": 30,
+  "picture": "drink6.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:50:56.146Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-16T10:10:44.304Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a71343b9a272a2126c530"
+  },
+  "name": "Drink",
+  "description": "delicuies",
+  "category": "Drinks",
+  "price": 30,
+  "picture": "drink7.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:51:00.905Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-16T10:10:48.644Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a713c3b9a272a2126c532"
+  },
+  "name": "Drink",
+  "description": "delicuies",
+  "category": "Drinks",
+  "price": 30,
+  "picture": "drink8.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:51:08.054Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-16T10:10:54.307Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a71403b9a272a2126c534"
+  },
+  "name": "Drink",
+  "description": "delicuies",
+  "category": "Drinks",
+  "price": 30,
+  "picture": "drink9.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:51:12.995Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-16T10:10:57.179Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a714b3b9a272a2126c536"
+  },
+  "name": "Drink",
+  "description": "delicuies",
+  "category": "Drinks",
+  "price": 10,
+  "picture": "drink9.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:51:23.299Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-16T10:11:00.705Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a715b3b9a272a2126c538"
+  },
+  "name": "Drink",
+  "description": "delicuies",
+  "category": "Drinks",
+  "price": 15,
+  "picture": "drink10.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:51:39.241Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-16T10:11:03.723Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "686a71653b9a272a2126c53a"
+  },
+  "name": "Drink",
+  "description": "delicuies",
+  "category": "Drinks",
+  "price": 19,
+  "picture": "drink11.png",
+  "createdAt": {
+    "$date": "2025-07-06T12:51:49.569Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-16T10:11:07.033Z"
+  },
+  "__v": 0
+}]

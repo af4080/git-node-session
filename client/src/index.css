@@ -1,0 +1,111 @@
+
+html {
+  font-size: 14px;
+}
+
+body {
+  font-family: var(--font-family);
+  font-weight: normal;
+  background: var(--surface-ground);
+  color: var(--text-color);
+  padding: 1rem;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* .card {
+  background: var(--surface-card);
+  padding: 2rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+} */
+/* *{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+} */
+.input{
+  background-color:rgb(30, 30, 30);
+  border: none;
+  width: 30vw;
+  height: 50px;
+  border-radius: 30px;
+  color: white;
+  padding-left: 10px;
+  justify-content: center;
+  min-width: 250px;
+}
+.label{
+  display: flex;
+  flex-direction: column; 
+  gap: 5px ;
+  font-size: 18px;
+}
+/* .p-dropdown-panel {
+  background-color: #f0f0f0;
+  border: 1px solid #ccc; 
+  border-radius: 5px;
+} */
+
+.p-dropdown-item {
+  padding: 10px; 
+}
+
+.p-dropdown-item:hover {
+  background-color: #e0e0e0; 
+}
+.linkToProduct{
+  /* font-size: 30px; */
+  font-size: 20px;
+  color: white;
+  /* font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; */
+}
+
+.p-dataview .p-dataview-header {
+  background: #00000000;
+  color: #212529;
+  border: none;
+  border-width: 1px 0 0 0;
+}
+.p-button {
+  color: #ffffff;
+  background: #585858;
+  border: 1px solid #585858;
+}
+
+.link-button {
+  text-decoration: none; 
+  color: white; 
+  background-color: black; 
+  padding: 8px 16px; 
+  transition: color 0.3s;
+  position: relative; 
+  font-size: 25px;
+}
+
+.link-button::after {
+  content: ''; 
+  display: block; 
+  height: 2px; 
+  background-color: red; 
+  width: 0; 
+  transition: width 0.3s;
+  position: absolute; 
+  left: 0;
+  bottom: -5px;
+}
+
+.link-button:hover::after {
+  width: 100%;
+}
+
+.link-button.active::after {
+  width: 100%; 
+}
+.grid-nogutter {
+  background: black;
+}
+.p-paginator {
+  background-color:black;
+  border: none;
+}
